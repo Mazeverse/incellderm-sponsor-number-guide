@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://incellderm-sponsor-number-guide.vercel.app/sitemap.xml
